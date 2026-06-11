@@ -1,0 +1,36 @@
+fruits=["la","kgg"]
+colors=["hehs,","hdhh"]
+lists = [colors, fruits]
+lists. append(["jejdj" ,"jgfh"])
+print (lists)
+
+
+
+
+laaa =[["jdg","nfhgc","jfgjf"],["djhd"]]
+laaa[0].insert(2, "jddj")
+laaa[1].insert(4,"idhgs")
+print(laaa)
+
+
+list=[["حليب","سكر","زيت","طحين"],["ماء","فراوله","نكهه","عصاره"]]
+print(list)
+input ("أضغط enter:\n")
+lists=[["كيك","لازانيا","معكرونه","بيتزا"],["عصير","ماتشا","ليمون","شوكولاه"]]
+print (lists)
+
+
+
+
+print("""أهلاً بك في لعبة ضع الأرنب
+هناك تسع حفر
+أين يجب أن يذهب الأرنب؟🐇""")
+field= [["hole 1", "hole 2", "hole 3"], ["hole 2.1","hole2.2","hole2.3"],["hole3.1","hole3.2","hole3.3"]]
+print (f"{field[0]} \n{field[1]} \n{field[2]}")
+hole = input("اكتب رقم السطر والعمود: ")
+num1=int (hole[0])
+num2=int(hole[1])
+
+field[num1 -1] [num2 -1] = "🐇"
+print ("نجح")
+print (f"{field[0]} \n{field[1]} \n{field[2]}")
